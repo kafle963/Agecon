@@ -1,11 +1,12 @@
 # Multi-stage build for Agecon Rust backend (Render Free Web Service)
-FROM rust:1.85-slim-bookworm AS builder
+FROM rust:slim-bookworm AS builder
 
 WORKDIR /app
 COPY Cargo.toml Cargo.lock ./
 COPY src ./src
 COPY migrations ./migrations
 
+ENV CARGO_BUILD_JOBS=1
 RUN cargo build --release --bin agentlayer-backend
 
 FROM debian:bookworm-slim AS runtime
