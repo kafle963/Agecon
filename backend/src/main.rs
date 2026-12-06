@@ -44,10 +44,18 @@ async fn main() -> anyhow::Result<()> {
             .allow_origin(Any)
             .allow_methods(Any)
             .allow_headers(Any)
-    } else {
-        let origin = config.cors_origin.parse::<axum::http::HeaderValue>()?;
+    } else if let Ok(origin) = config.cors_origin.parse::<axum::http::HeaderValue>() {
         CorsLayer::new()
             .allow_origin(AllowOrigin::exact(origin))
+            .allow_methods(Any)
+            .allow_headers(Any)
+    } else {
+        tracing::warn!(
+            "Invalid CORS_ORIGIN '{}'; falling back to AllowOrigin::any()",
+            config.cors_origin
+        );
+        CorsLayer::new()
+            .allow_origin(Any)
             .allow_methods(Any)
             .allow_headers(Any)
     };

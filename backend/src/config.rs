@@ -46,7 +46,15 @@ impl AppConfig {
         };
 
         let cors_origin = env::var("CORS_ORIGIN")
-            .unwrap_or_else(|_| "http://localhost:3000".to_string());
+            .unwrap_or_else(|_| "http://localhost:3000".to_string())
+            .trim()
+            .trim_end_matches('/')
+            .to_string();
+        let cors_origin = if cors_origin.is_empty() {
+            "*".to_string()
+        } else {
+            cors_origin
+        };
 
         let smtp_username = opt_env("SMTP_USERNAME");
         let smtp_password = opt_env("SMTP_PASSWORD");
