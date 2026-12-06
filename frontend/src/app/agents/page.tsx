@@ -205,7 +205,7 @@ export default function ApiKeysPage() {
                         {agent.name}
                       </Link>
                       <span className="text-[11.5px] text-[var(--text-tertiary)]">
-                        {agent.developer_name} ({agent.developer_email})
+                        {agent.developer_name}
                       </span>
                     </td>
                     <td className="py-3 px-4 font-mono text-[12px] text-[var(--text-secondary)]">

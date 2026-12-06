@@ -285,7 +285,7 @@ pub async fn agent_get_business(
         industry: p.industry,
         location: p.location,
         contact: PublicContactDto {
-            email: p.contact_email,
+            email: None,
             phone: p.phone,
         },
         business_hours: p.business_hours,

@@ -115,7 +115,6 @@ pub fn build_schema_org_json_ld(profile: &BusinessProfileDto) -> Value {
         "name": profile.name,
         "url": profile.website_url,
         "description": profile.description,
-        "email": profile.contact_email,
         "telephone": profile.phone,
         "sameAs": profile.social_links,
         "makesOffer": offers,

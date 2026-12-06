@@ -90,7 +90,7 @@ export default function AgentDetailPage() {
             />
           </div>
           <p className="text-xs text-[var(--text-secondary)] mt-0.5">
-            Developer: {agent.developer_name} ({agent.developer_email})
+            Developer: {agent.developer_name}
           </p>
         </div>
 

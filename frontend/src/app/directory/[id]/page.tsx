@@ -2,7 +2,7 @@
 
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ExternalLink, Globe, Mail, MapPin, Phone } from "lucide-react";
+import { ExternalLink, Globe, MapPin, Phone } from "lucide-react";
 import { API_BASE_URL, api } from "@/lib/api";
 import type { BusinessProfile } from "@/types/agentlayer";
 
@@ -92,18 +92,11 @@ export default function PublicDirectoryDetailPage() {
         </div>
       )}
 
-      {(profile.contact_email || profile.phone) && (
+      {profile.phone && (
         <div className="mac-surface p-4 flex flex-wrap gap-6 text-xs text-[var(--text-secondary)]">
-          {profile.contact_email && (
-            <span className="inline-flex items-center gap-1.5">
-              <Mail className="h-3.5 w-3.5" /> {profile.contact_email}
-            </span>
-          )}
-          {profile.phone && (
-            <span className="inline-flex items-center gap-1.5">
-              <Phone className="h-3.5 w-3.5" /> {profile.phone}
-            </span>
-          )}
+          <span className="inline-flex items-center gap-1.5">
+            <Phone className="h-3.5 w-3.5" /> {profile.phone}
+          </span>
         </div>
       )}
 
