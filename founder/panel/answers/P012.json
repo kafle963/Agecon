@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I haven't seen clients actually hiring digital agencies through Claude or MCP agents yet, so paying $29/month for a directory listing feels premature.",
+  "objection": "Are real clients actually using Claude or MCP agents to hire agencies yet?",
+  "would_change_my_mind": "Proof that even a handful of actual client inquiries or leads are originating through Claude or MCP agent queries each month.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 15,
+  "price_too_expensive": 29
+}

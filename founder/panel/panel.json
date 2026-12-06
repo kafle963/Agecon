@@ -1,0 +1,86 @@
+{
+ "n": 20,
+ "seed": 482694,
+ "customer": {
+  "business": "AgentLayer",
+  "target": "Founders and ops leads at digital, creator, and B2B service agencies (2 to 35 staff) who rely on inbound client enquiries and quotes",
+  "where": "Online (North America / Europe / Global English-speaking B2B agencies)",
+  "age": [
+   25,
+   52
+  ],
+  "segments": [
+   {
+    "name": "Solo / micro-agency founder (2-5 staff)",
+    "share": 0.45,
+    "income": [
+     55000,
+     120000
+    ]
+   },
+   {
+    "name": "Growing boutique agency owner (6-15 staff)",
+    "share": 0.35,
+    "income": [
+     120000,
+     250000
+    ]
+   },
+   {
+    "name": "Established agency partner / ops lead (16-35 staff)",
+    "share": 0.2,
+    "income": [
+     180000,
+     400000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "CRM-anchored operator",
+    "share": 0.25,
+    "how": "Runs all client leads through HubSpot, Pipedrive, or Gmail and refuses to check another separate inbox."
+   },
+   {
+    "name": "AI-curious early adopter",
+    "share": 0.2,
+    "how": "Uses Claude or ChatGPT daily for proposals and ops, and experiments with new AI distribution channels early."
+   },
+   {
+    "name": "ROI-skeptical pragmatist",
+    "share": 0.2,
+    "how": "Only pays for tools that demonstrably bring qualified client leads within 30 days."
+   },
+   {
+    "name": "Spam-fatigued founder",
+    "share": 0.15,
+    "how": "Gets dozens of cold pitches and vague 'how much?' emails every week and ignores anything unstructured."
+   },
+   {
+    "name": "Wait-and-see follower",
+    "share": 0.1,
+    "how": "Waits until peers or competitors adopt a new channel before signing up."
+   },
+   {
+    "name": "Set-and-forget buyer",
+    "share": 0.1,
+    "how": "Will pay a modest monthly fee if setup takes under 10 minutes and requires zero ongoing maintenance."
+   }
+  ],
+  "objections": [
+   "Why can't an AI just email our info@ address or fill our contact form?",
+   "Are real clients actually using Claude or MCP agents to hire agencies yet?",
+   "I do not want another dashboard inbox to check and reply in manually",
+   "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+   "I don't have time to configure schemas or technical API keys",
+   "What stops spam bots from abusing this just like email?"
+  ],
+  "habits": [
+   "you check Gmail and Slack between client calls all day",
+   "you lose 30 minutes a day sorting vague enquiries that have no budget or timeline",
+   "you already pay for a website, a CRM, and a scheduling link",
+   "you test new AI tools on Friday afternoons if setup looks fast"
+  ]
+ },
+ "pitch": "AgentLayer makes your agency discoverable and reachable by AI assistants (like Claude and ChatGPT) through a verified profile, REST API, and MCP server.\nYou choose which structured requests you accept (enquiries, quote requests, questions, or appointments) and which fields an AI must fill out before sending.\nNew requests arrive in your dashboard and your Gmail as a plain-English summary, and you stay in control of accepting and replying.\nFree basic listing; Pro plan is $29/month per business for all capabilities, Gmail alerts, and analytics. Set up in 5 minutes from your website URL or manually."
+}

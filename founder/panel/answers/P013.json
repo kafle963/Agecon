@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I already deal with enough junk in my inbox and contact forms; until I see how this filters out AI scraping and spam bots, I'm not letting it near my client intake.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "would_change_my_mind": "A foolproof spam and bot mitigation layer with verified agent cryptographic signing or escrow.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

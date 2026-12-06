@@ -1,0 +1,43 @@
+[package]
+name = "agentlayer-backend"
+version = "0.1.0"
+edition = "2021"
+description = "AgentLayer Version 0.1 backend in Rust"
+
+[dependencies]
+# Web framework & async runtime
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+
+# Database (PostgreSQL via SQLx)
+sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "chrono", "json", "migrate"] }
+
+# Serialization & types
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+
+# HTTP client & HTML parsing (rustls-tls avoids OpenSSL native build issues on Windows)
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "gzip", "deflate"] }
+scraper = "0.22"
+url = "2"
+
+# OpenAPI documentation
+utoipa = { version = "5", features = ["axum_extras", "chrono", "uuid"] }
+
+# Model Context Protocol (MCP) SDK
+rmcp = { version = "3.12", features = ["server", "transport-io", "client", "macros"] }
+
+# Logging & error handling
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2"
+anyhow = "1"
+dotenvy = "0.15"
+sha2 = "0.10"
+lettre = { version = "0.11", default-features = false, features = ["tokio1-rustls-tls", "smtp-transport", "builder"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["ring", "tls12"] }
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
+webpki-roots = "1.0.12"

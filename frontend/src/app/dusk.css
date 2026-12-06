@@ -1,0 +1,310 @@
+/* Hallmark · shape: app screen · theme: Dusk · module: midnight-navy-evolved · v2.1.0 */
+/* Dusk Theme Module — deep midnight navy dark cards by default + optional light mode toggle */
+
+:root {
+  --space-bg-main: #0B101D;
+  --space-bg-secondary: #111828;
+  --space-bg-elevated: #161F33;
+  --space-bg-midnight: #1C2740;
+  --space-text-primary: #F4F6FB;
+  --space-text-secondary: #9CA6BC;
+  --space-champagne: #D6BB98;
+  --space-lavender: #6F86F7;
+  --space-border: rgba(255, 255, 255, 0.09);
+  --space-border-strong: rgba(255, 255, 255, 0.17);
+
+  /* Shell & Default Dark Theme Tokens */
+  --shell: #0B1220;
+  --shell-hover: #1E293B;
+  --shell-border: rgba(255, 255, 255, 0.09);
+  --shell-text: #F8FAFC;
+  --shell-muted: #94A3B8;
+  --shell-section: #64748B;
+
+  --bg: var(--space-bg-main);
+  --card: var(--space-bg-secondary);
+  --card-border: var(--space-border);
+  --primary: #4C68D7;
+  --primary-hover: #5D78E6;
+  --primary-ink: #F8FAFF;
+  --primary-soft: rgba(76, 104, 215, 0.16);
+  --text-heading: var(--space-text-primary);
+  --text-body: var(--space-text-secondary);
+  --text-muted: #6F7A94;
+
+  --success: #4ADE80;
+  --success-soft: rgba(22, 163, 74, 0.15);
+  --success-border: rgba(74, 222, 128, 0.28);
+  --warning: var(--space-champagne);
+  --warning-soft: rgba(214, 187, 152, 0.12);
+  --warning-border: rgba(214, 187, 152, 0.28);
+  --danger: #FCA5A5;
+  --danger-soft: rgba(185, 28, 28, 0.18);
+  --danger-border: rgba(254, 202, 202, 0.28);
+
+  /* Semantic Aliases */
+  --bg-canvas: var(--bg);
+  --bg-secondary: var(--card);
+  --bg-sidebar: #0E1423;
+  --bg-topbar: rgba(11, 16, 29, 0.80);
+  --bg-surface: var(--card);
+  --bg-elevated: var(--space-bg-elevated);
+  --bg-midnight: var(--space-bg-midnight);
+  --bg-surface-hover: #1D2740;
+  --bg-input: #0E1423;
+
+  --text-primary: var(--text-heading);
+  --text-secondary: var(--text-body);
+  --text-tertiary: var(--text-muted);
+
+  --border-hairline: var(--card-border);
+  --border-strong: var(--space-border-strong);
+
+  --accent: var(--primary);
+  --accent-hover: var(--primary-hover);
+  --accent-ink: var(--primary-ink);
+  --accent-2: var(--space-champagne);
+  --accent-soft: var(--primary-soft);
+  --apricot-soft: var(--warning-soft);
+  --apricot-border: var(--warning-border);
+  --color-success: var(--success);
+  --color-error: var(--danger);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-stage: 26px;
+  --shadow-dusk-panel: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 24px 54px -28px rgba(3, 6, 16, 0.82);
+  --shadow-dusk-hover: inset 0 1px 0 rgba(255, 255, 255, 0.10), 0 28px 60px -24px rgba(3, 6, 16, 0.9);
+  --dusk-surface-grad: linear-gradient(180deg, rgba(22, 31, 51, 0.78) 0%, rgba(17, 24, 40, 0.94) 100%);
+  --dusk-cosmic-radial: radial-gradient(65% 55% at 50% 0%, rgba(28, 39, 64, 0.55) 0%, rgba(11, 16, 29, 0) 100%);
+  --dusk-horizon-glow: radial-gradient(50% 60% at 50% 100%, rgba(76, 104, 215, 0.16) 0%, rgba(214, 187, 152, 0.10) 45%, transparent 75%);
+
+  --dusk-hero-bg: var(--space-bg-main);
+  --dusk-hero-ink: var(--space-text-primary);
+  --dusk-hero-muted: var(--space-text-secondary);
+  --dusk-hero-glass: rgba(17, 24, 40, 0.78);
+  --dusk-hero-glass-border: rgba(255, 255, 255, 0.12);
+
+  /* Light Mode Overrides (when user toggles sun icon) */
+  --light-bg: #F3F6FB;
+  --light-card: #FCFDFE;
+  --light-card-border: #E5EAF3;
+  --light-text-heading: #0F172A;
+  --light-text-body: #475569;
+  --light-text-muted: #94A3B8;
+  --light-border-strong: #CBD5E1;
+  --light-primary: #3B55A8;
+  --light-primary-hover: #314893;
+  --light-primary-soft: #EEF2FF;
+  --light-success: #16A34A;
+  --light-success-soft: #ECFDF5;
+  --light-success-border: #BBF7D0;
+  --light-warning: #D97706;
+  --light-warning-soft: #FFFBEB;
+  --light-warning-border: #FDE68A;
+  --light-danger: #B91C1C;
+  --light-danger-soft: #FEF2F2;
+  --light-danger-border: #FECACA;
+  --light-shadow-panel: 0 2px 10px rgba(17, 22, 37, 0.05), 0 18px 40px -28px rgba(17, 22, 37, 0.12);
+  --light-shadow-hover: 0 8px 24px -12px rgba(17, 22, 37, 0.14);
+
+  /* Auth split light panel tokens */
+  --auth-light-bg: #FCFDFE;
+  --auth-light-ink: #111625;
+  --auth-light-muted: #646D82;
+  --auth-light-border: #E2E6F0;
+  --auth-light-input-bg: #FCFDFE;
+  --auth-primary-btn: #3B55A8;
+  --auth-primary-btn-hover: #314893;
+  --auth-primary-btn-ink: #F9FBFF;
+  --auth-right-bg: radial-gradient(85% 70% at 80% 18%, rgba(76, 104, 215, 0.24) 0%, transparent 60%),
+    radial-gradient(70% 60% at 20% 85%, rgba(214, 187, 152, 0.14) 0%, transparent 65%),
+    linear-gradient(155deg, #090E1A 0%, #0F172A 52%, #18233C 100%);
+}
+
+html:not(.dark) {
+  color-scheme: light;
+  --bg: var(--light-bg);
+  --card: var(--light-card);
+  --card-border: var(--light-card-border);
+  --primary: var(--light-primary);
+  --primary-hover: var(--light-primary-hover);
+  --primary-soft: var(--light-primary-soft);
+  --text-heading: var(--light-text-heading);
+  --text-body: var(--light-text-body);
+  --text-muted: var(--light-text-muted);
+  --border-strong: var(--light-border-strong);
+
+  --success: var(--light-success);
+  --success-soft: var(--light-success-soft);
+  --success-border: var(--light-success-border);
+  --warning: var(--light-warning);
+  --warning-soft: var(--light-warning-soft);
+  --warning-border: var(--light-warning-border);
+  --danger: var(--light-danger);
+  --danger-soft: var(--light-danger-soft);
+  --danger-border: var(--light-danger-border);
+
+  --bg-elevated: var(--light-bg);
+  --bg-surface-hover: var(--light-primary-soft);
+  --bg-input: var(--light-card);
+  --bg-topbar: color-mix(in oklab, var(--light-card) 86%, transparent);
+  --shadow-dusk-panel: var(--light-shadow-panel);
+  --shadow-dusk-hover: var(--light-shadow-hover);
+  --dusk-surface-grad: none;
+}
+
+.dusk-panel,
+.infra-surface,
+.mac-surface {
+  background: var(--dusk-surface-grad);
+  background-color: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-dusk-panel);
+}
+
+.dusk-panel-interactive {
+  transition: transform var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+}
+
+.dusk-panel-interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-dusk-hover);
+}
+
+.space-stage {
+  background: var(--dusk-surface-grad);
+  background-color: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-stage);
+  box-shadow: var(--shadow-dusk-panel);
+}
+
+.infra-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-inner);
+}
+
+.dusk-apricot-strip {
+  background-color: var(--warning-soft);
+  border: 1px solid var(--warning-border);
+  border-radius: var(--radius-inner);
+  color: var(--warning);
+}
+
+.dusk-initial {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--card-border);
+  color: var(--text-body);
+  flex-shrink: 0;
+}
+
+.infra-input,
+.mac-input {
+  background-color: var(--bg-input);
+  color: var(--text-heading);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-inner);
+  font-size: 13.5px;
+  transition: border-color var(--dur-micro) var(--ease-out);
+}
+
+.infra-input:focus,
+.mac-input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.dusk-hero-stage {
+  background-color: var(--dusk-hero-bg);
+  color: var(--dusk-hero-ink);
+}
+
+.dusk-hero-muted {
+  color: var(--dusk-hero-muted);
+}
+
+.space-cosmic-top {
+  background-image: var(--dusk-cosmic-radial);
+}
+
+.space-horizon-glow {
+  background-image: var(--dusk-horizon-glow);
+}
+
+.auth-light-panel {
+  background-color: var(--auth-light-bg);
+  color: var(--auth-light-ink);
+}
+
+.auth-light-muted {
+  color: var(--auth-light-muted);
+}
+
+.auth-light-input {
+  background-color: var(--auth-light-input-bg);
+  color: var(--auth-light-ink);
+  border: 1px solid var(--auth-light-border);
+  border-radius: 14px;
+  font-size: 14px;
+  transition: border-color var(--dur-micro) var(--ease-out);
+}
+
+.auth-light-input:focus {
+  border-color: var(--auth-primary-btn);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.auth-light-social {
+  background-color: var(--auth-light-bg);
+  color: var(--auth-light-ink);
+  border: 1px solid var(--auth-light-border);
+  border-radius: var(--radius-pill);
+  transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+
+.auth-light-social:hover {
+  background-color: var(--color-well);
+}
+
+.auth-primary-cta {
+  background-color: var(--auth-primary-btn);
+  color: var(--auth-primary-btn-ink);
+  border-radius: var(--radius-pill);
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+
+.auth-primary-cta:hover {
+  background-color: var(--auth-primary-btn-hover);
+}
+
+.auth-right-gradient {
+  background: var(--auth-right-bg);
+  color: var(--space-text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dusk-panel-interactive,
+  .infra-input,
+  .mac-input,
+  .auth-light-input,
+  .auth-light-social,
+  .auth-primary-cta {
+    transition: none;
+  }
+  .dusk-panel-interactive:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,170 @@
+{
+ "business": "AgentLayer",
+ "seed": 482694,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 4,
+ "passes": 16,
+ "buy_rate": 0.2,
+ "by_segment": [
+  [
+   "Established agency partner / ops lead (16-35 staff)",
+   4,
+   0.25
+  ],
+  [
+   "Solo / micro-agency founder (2-5 staff)",
+   9,
+   0.2222222222222222
+  ],
+  [
+   "Growing boutique agency owner (6-15 staff)",
+   7,
+   0.14285714285714285
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Set-and-forget buyer",
+   2,
+   0.5
+  ],
+  [
+   "CRM-anchored operator",
+   5,
+   0.4
+  ],
+  [
+   "AI-curious early adopter",
+   4,
+   0.25
+  ],
+  [
+   "ROI-skeptical pragmatist",
+   4,
+   0.0
+  ],
+  [
+   "Wait-and-see follower",
+   2,
+   0.0
+  ],
+  [
+   "Spam-fatigued founder",
+   3,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "under $97,000",
+   5,
+   0.4
+  ],
+  [
+   "$184,000 and up",
+   7,
+   0.2857142857142857
+  ],
+  [
+   "$97,000 to $184,000",
+   8,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "trust",
+   8,
+   [
+    "I'm not adding another dashboard to monitor when 90% of AI bot traffic is garbage scraping anyway. Unless it integrates directly into the HubSpot inbox I already live in without spamming my Gmail, it's a pass.",
+    "I already live inside HubSpot and Gmail, and the first thing I think about when opening doors to AI agents is how much spam and junk it's going to invite. Until I know how they prevent bots from trashing my lead flow, I'm not touching it."
+   ],
+   [
+    "P005",
+    "P006"
+   ]
+  ],
+  [
+   "need",
+   4,
+   [
+    "AI assistant discovery isn't where my boutique agency clients are searching yet, and I don't need another dashboard inbox to monitor.",
+    "Most of our inbound agency leads come from referrals and direct Google searches, so paying for an AI-specific directory protocol feels premature when standard contact forms work fine."
+   ],
+   [
+    "P003",
+    "P009"
+   ]
+  ],
+  [
+   "timing",
+   3,
+   [
+    "I don't have time to configure schemas or technical API keys, and I'm not convinced AI assistants are sending enough clients our way right now to bother.",
+    "Most of our clients find us through referrals and LinkedIn, not AI assistants, so it's not a priority right now."
+   ],
+   [
+    "P001",
+    "P002"
+   ]
+  ],
+  [
+   "convenience",
+   1,
+   [
+    "I already manage enough inbound channels and do not want yet another dashboard inbox to monitor. Word of mouth drives our boutique agency, not AI assistants."
+   ],
+   [
+    "P020"
+   ]
+  ]
+ ],
+ "why_yes": [
+  [
+   "need",
+   2,
+   [
+    "At $29/month, if this actually routes verified AI agent queries directly into my Gmail without forcing another dashboard, it's worth a shot to capture early AI traffic.",
+    "At $29/month it's a negligible expense for an agency of our size, and if clients start using Claude or ChatGPT to source vetted agency partners directly, we need to be there before competitors."
+   ],
+   [
+    "P004",
+    "P018"
+   ]
+  ],
+  [
+   "convenience",
+   2,
+   [
+    "If this actually filters out vague enquiries and saves me 30 minutes a day of sorting, $29 is a no-brainer.",
+    "If it hooks straight into Gmail and takes 5 minutes from our website URL, $29/month is worth testing on a Friday afternoon to see if any AI-driven leads actually drop in."
+   ],
+   [
+    "P014",
+    "P019"
+   ]
+  ]
+ ],
+ "flip": [
+  "Proof that clients are actively searching for agencies through ChatGPT/Claude right now and it takes literally 1 click with zero schema setup.",
+  "Proof that actual prospective clients are currently using AI assistants to book boutique agency services.",
+  "Proven proof that clients are actively hiring agencies through AI assistants, with direct sync to my CRM.",
+  "A native two-way HubSpot integration that filters out automated junk before it ever hits my alerts.",
+  "A foolproof anti-spam verification system or direct HubSpot native integration that filters out automated junk.",
+  "Seeing three other established agencies in our space actually close inbound client deals through AI assistants.",
+  "Proof that real clients are actually searching for and hiring agencies directly through AI assistants right now.",
+  "If a measurable volume of our inbound leads actually started coming directly through AI client agents.",
+  "A robust cryptographic verification system or zero-tolerance spam/rate-limiting architecture that guarantees only genuine, pre-vetted AI user intents reach our inbox.",
+  "Proof that a significant and growing percentage of our ideal B2B clients are actually sourcing their service agency providers directly through conversational AI assistants.",
+  "Proof that even a handful of actual client inquiries or leads are originating through Claude or MCP agent queries each month.",
+  "A foolproof spam and bot mitigation layer with verified agent cryptographic signing or escrow.",
+  "Demonstrated client search volume on AI platforms and direct HubSpot/Pipedrive integration.",
+  "Verified case studies showing real clients using AI assistants to source and book micro-agencies.",
+  "Seeing concrete evidence that real clients are using AI assistants to hire agencies and that spam is filtered out.",
+  "If it routed verified client requests straight into our existing CRM without requiring a new dashboard."
+ ],
+ "purchases_first_month_per_buyer": 1.0,
+ "price_answers": 20
+}

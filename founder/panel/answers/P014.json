@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "If this actually filters out vague enquiries and saves me 30 minutes a day of sorting, $29 is a no-brainer.",
+  "objection": "I wonder if any real clients are actually using AI assistants to find agencies yet or if it's an empty directory.",
+  "would_change_my_mind": "Seeing concrete stats on search volume or successful client matches through AI platforms.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 79,
+  "price_too_expensive": 150
+}

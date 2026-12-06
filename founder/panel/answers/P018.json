@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "At $29/month it's a negligible expense for an agency of our size, and if clients start using Claude or ChatGPT to source vetted agency partners directly, we need to be there before competitors.",
+  "objection": "I worry that AI assistants won't actually route meaningful commercial traffic to an independent directory or protocol layer anytime soon.",
+  "would_change_my_mind": "Proof that real, high-value client briefs are actually originating from AI assistants rather than just human visits.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 79,
+  "price_too_expensive": 150
+}

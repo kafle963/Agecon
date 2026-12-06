@@ -1,0 +1,26 @@
+{
+  "business": "AgentLayer (Pro SaaS — Prototype & Year 1 Plan)",
+  "unit": "client-month",
+  "price": 29.00,
+  "variable": [
+    {"label": "Stripe card fee (2.9% + $0.30 on $29)", "cost": 1.14},
+    {"label": "Transactional email / notification share (est.)", "cost": 0.15},
+    {"label": "LLM website scan amortized share (est.)", "cost": 0.25}
+  ],
+  "fixed_monthly": [
+    {"label": "Fly.io Rust API + MCP host (est.)", "cost": 15.00},
+    {"label": "Vercel Pro (Next.js frontend)", "cost": 20.00},
+    {"label": "Supabase Pro (PostgreSQL + Auth)", "cost": 25.00},
+    {"label": "Upstash Redis (rate limiting & cache)", "cost": 10.00},
+    {"label": "Resend + monitoring buffer (est.)", "cost": 10.00}
+  ],
+  "startup": [
+    {"label": "Domain registration (.com/.dev via Cloudflare)", "cost": 20.00},
+    {"label": "Initial LLM scan credits", "cost": 20.00},
+    {"label": "Demo & initial outreach budget (est.)", "cost": 160.00}
+  ],
+  "days_per_month": 1,
+  "capacity_per_day": 500,
+  "plan_per_day": 30,
+  "ramp_per_day": [0, 2, 4, 7, 10, 14, 18, 22, 26, 30, 35, 40]
+}

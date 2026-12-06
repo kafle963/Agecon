@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Frankly, I don't see enough clients currently using AI assistants to discover boutique agencies to justify adding another dashboard and a monthly fee, and I worry about getting flooded with garbage automated bot spam.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "would_change_my_mind": "Proof that real clients are actually searching for and hiring agencies directly through AI assistants right now.",
+  "price_too_cheap": 5,
+  "price_cheap": 10,
+  "price_expensive": 50,
+  "price_too_expensive": 100
+}

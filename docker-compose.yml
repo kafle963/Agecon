@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: agentlayer-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: agentlayer
+    ports:
+      - "5432:5432"
+    volumes:
+      - agentlayer_pgdata:/var/lib/postgresql/data
+
+volumes:
+  agentlayer_pgdata:

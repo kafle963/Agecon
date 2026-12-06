@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "As an agency owner dealing with constant spam filters and cold outreach noise, I need to know how this prevents every bot in existence from spamming our quote system via AI before I'd even consider installing it.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "would_change_my_mind": "A robust cryptographic verification system or zero-tolerance spam/rate-limiting architecture that guarantees only genuine, pre-vetted AI user intents reach our inbox.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

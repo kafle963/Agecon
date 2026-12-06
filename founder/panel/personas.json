@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Caleb",
+  "age": 48,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 60000,
+  "behaviour": "ROI-skeptical pragmatist",
+  "behaviour_how": "Only pays for tools that demonstrably bring qualified client leads within 30 days.",
+  "objection": "I don't have time to configure schemas or technical API keys",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P002",
+  "name": "Clara",
+  "age": 28,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 153000,
+  "behaviour": "Wait-and-see follower",
+  "behaviour_how": "Waits until peers or competitors adopt a new channel before signing up.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P003",
+  "name": "Andre",
+  "age": 34,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 207000,
+  "behaviour": "ROI-skeptical pragmatist",
+  "behaviour_how": "Only pays for tools that demonstrably bring qualified client leads within 30 days.",
+  "objection": "I do not want another dashboard inbox to check and reply in manually",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P004",
+  "name": "Mei",
+  "age": 31,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 245000,
+  "behaviour": "CRM-anchored operator",
+  "behaviour_how": "Runs all client leads through HubSpot, Pipedrive, or Gmail and refuses to check another separate inbox.",
+  "objection": "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P005",
+  "name": "Bilal",
+  "age": 52,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 97000,
+  "behaviour": "CRM-anchored operator",
+  "behaviour_how": "Runs all client leads through HubSpot, Pipedrive, or Gmail and refuses to check another separate inbox.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you test new AI tools on Friday afternoons if setup looks fast"
+ },
+ {
+  "id": "P006",
+  "name": "Keisha",
+  "age": 38,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 221000,
+  "behaviour": "CRM-anchored operator",
+  "behaviour_how": "Runs all client leads through HubSpot, Pipedrive, or Gmail and refuses to check another separate inbox.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P007",
+  "name": "Daniel",
+  "age": 52,
+  "segment": "Established agency partner / ops lead (16-35 staff)",
+  "income": 362000,
+  "behaviour": "Wait-and-see follower",
+  "behaviour_how": "Waits until peers or competitors adopt a new channel before signing up.",
+  "objection": "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P008",
+  "name": "Darius",
+  "age": 30,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 157000,
+  "behaviour": "Set-and-forget buyer",
+  "behaviour_how": "Will pay a modest monthly fee if setup takes under 10 minutes and requires zero ongoing maintenance.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P009",
+  "name": "Sana",
+  "age": 36,
+  "segment": "Established agency partner / ops lead (16-35 staff)",
+  "income": 359000,
+  "behaviour": "AI-curious early adopter",
+  "behaviour_how": "Uses Claude or ChatGPT daily for proposals and ops, and experiments with new AI distribution channels early.",
+  "objection": "Why can't an AI just email our info@ address or fill our contact form?",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P010",
+  "name": "Adrian",
+  "age": 46,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 155000,
+  "behaviour": "AI-curious early adopter",
+  "behaviour_how": "Uses Claude or ChatGPT daily for proposals and ops, and experiments with new AI distribution channels early.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P011",
+  "name": "Lucia",
+  "age": 48,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 66000,
+  "behaviour": "ROI-skeptical pragmatist",
+  "behaviour_how": "Only pays for tools that demonstrably bring qualified client leads within 30 days.",
+  "objection": "Why can't an AI just email our info@ address or fill our contact form?",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P012",
+  "name": "June",
+  "age": 41,
+  "segment": "Established agency partner / ops lead (16-35 staff)",
+  "income": 184000,
+  "behaviour": "ROI-skeptical pragmatist",
+  "behaviour_how": "Only pays for tools that demonstrably bring qualified client leads within 30 days.",
+  "objection": "Are real clients actually using Claude or MCP agents to hire agencies yet?",
+  "habit": "you check Gmail and Slack between client calls all day"
+ },
+ {
+  "id": "P013",
+  "name": "Kofi",
+  "age": 36,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 98000,
+  "behaviour": "AI-curious early adopter",
+  "behaviour_how": "Uses Claude or ChatGPT daily for proposals and ops, and experiments with new AI distribution channels early.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you test new AI tools on Friday afternoons if setup looks fast"
+ },
+ {
+  "id": "P014",
+  "name": "Lina",
+  "age": 41,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 85000,
+  "behaviour": "Set-and-forget buyer",
+  "behaviour_how": "Will pay a modest monthly fee if setup takes under 10 minutes and requires zero ongoing maintenance.",
+  "objection": "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+  "habit": "you lose 30 minutes a day sorting vague enquiries that have no budget or timeline"
+ },
+ {
+  "id": "P015",
+  "name": "Ravi",
+  "age": 43,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 55000,
+  "behaviour": "CRM-anchored operator",
+  "behaviour_how": "Runs all client leads through HubSpot, Pipedrive, or Gmail and refuses to check another separate inbox.",
+  "objection": "I do not want another dashboard inbox to check and reply in manually",
+  "habit": "you lose 30 minutes a day sorting vague enquiries that have no budget or timeline"
+ },
+ {
+  "id": "P016",
+  "name": "Owen",
+  "age": 50,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 98000,
+  "behaviour": "Spam-fatigued founder",
+  "behaviour_how": "Gets dozens of cold pitches and vague 'how much?' emails every week and ignores anything unstructured.",
+  "objection": "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P017",
+  "name": "Felix",
+  "age": 41,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 97000,
+  "behaviour": "Spam-fatigued founder",
+  "behaviour_how": "Gets dozens of cold pitches and vague 'how much?' emails every week and ignores anything unstructured.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P018",
+  "name": "Diego",
+  "age": 51,
+  "segment": "Established agency partner / ops lead (16-35 staff)",
+  "income": 319000,
+  "behaviour": "AI-curious early adopter",
+  "behaviour_how": "Uses Claude or ChatGPT daily for proposals and ops, and experiments with new AI distribution channels early.",
+  "objection": "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ },
+ {
+  "id": "P019",
+  "name": "Pablo",
+  "age": 26,
+  "segment": "Solo / micro-agency founder (2-5 staff)",
+  "income": 87000,
+  "behaviour": "CRM-anchored operator",
+  "behaviour_how": "Runs all client leads through HubSpot, Pipedrive, or Gmail and refuses to check another separate inbox.",
+  "objection": "$29/month is cheap, so will it actually bring real leads or is it an empty directory?",
+  "habit": "you test new AI tools on Friday afternoons if setup looks fast"
+ },
+ {
+  "id": "P020",
+  "name": "Poppy",
+  "age": 46,
+  "segment": "Growing boutique agency owner (6-15 staff)",
+  "income": 127000,
+  "behaviour": "Spam-fatigued founder",
+  "behaviour_how": "Gets dozens of cold pitches and vague 'how much?' emails every week and ignores anything unstructured.",
+  "objection": "I do not want another dashboard inbox to check and reply in manually",
+  "habit": "you already pay for a website, a CRM, and a scheduling link"
+ }
+]

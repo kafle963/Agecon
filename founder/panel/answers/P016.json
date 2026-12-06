@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I get pitched SEO directories and lead-gen snake oil every week, and until actual clients are searching for agencies through AI assistants, this feels like an empty directory.",
+  "objection": "Skeptical that AI assistants will drive real billable client leads rather than just more bot spam.",
+  "would_change_my_mind": "Verified case studies showing real clients using AI assistants to source and book micro-agencies.",
+  "price_too_cheap": 9,
+  "price_cheap": 19,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}

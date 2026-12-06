@@ -1,0 +1,6 @@
+name,type,url,location_or_channel,price_of_comparable_item,what_it_sells,positioning_line,rating,review_count,source_date
+BusinessMCP,Direct,https://businessmcp.com,Online / MCP,"$99-$499/mo typical MCP tier","Hosted MCP endpoints unifying business data (CRMs, Stripe, DBs) for AI agents","Turn your business data into an MCP endpoint",N/A,0,2026-12-04
+LLM Submitter / llms.txt tools,Indirect,https://llmsubmitter.com,Online / AIO,"$50-$199/mo","llms.txt generation, site readiness audits, and AI citation tracking","Make websites readable and tracked by LLMs",N/A,0,2026-12-04
+Sellbird (ethanplusai),Adjacent (Not Direct),https://github.com/ethanplusai/sellbird,Open-source local CLI,"Free (uses existing Claude/ChatGPT plan)","Outbound B2B cold email prospecting, website profiling, and outbox approval","Open-source AI sales outreach running on your Claude/Codex plan",N/A,0,2026-12-04
+Mintlify / GitBook llms.txt,Indirect,https://mintlify.com,Online / Docs hosting,"Free-$150+/mo","Documentation hosting with native auto-generated llms.txt","Developer documentation with native llms.txt",N/A,0,2026-12-04
+Standard Web Forms + info@ Email,Substitute,https://gmail.com,Every business website,"$0-$6/mo","Contact forms and manual email replies","Direct human inbox",N/A,0,2026-12-04

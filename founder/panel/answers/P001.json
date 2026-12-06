@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "timing",
+  "reason": "I don't have time to configure schemas or technical API keys, and I'm not convinced AI assistants are sending enough clients our way right now to bother.",
+  "objection": "I don't have time to configure schemas or technical API keys",
+  "would_change_my_mind": "Proof that clients are actively searching for agencies through ChatGPT/Claude right now and it takes literally 1 click with zero schema setup.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 49,
+  "price_too_expensive": 79
+}

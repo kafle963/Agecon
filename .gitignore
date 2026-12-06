@@ -1,0 +1,24 @@
+# Secrets & local environment files (NEVER commit to a public repo)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+
+# Rust build artifacts
+backend/target/
+**/*.rs.bk
+
+# Next.js & Node artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+node_modules/
+.next/
+
+# Cloned reference repos & logs
+free-for-dev/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

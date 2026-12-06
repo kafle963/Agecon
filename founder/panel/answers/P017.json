@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "As a micro-agency founder already drowning in spam, I don't see clients searching for my services via AI agents yet, and I worry it will just open a new firehose of bot spam.",
+  "objection": "What stops spam bots from abusing this just like email?",
+  "would_change_my_mind": "Seeing concrete evidence that real clients are using AI assistants to hire agencies and that spam is filtered out.",
+  "price_too_cheap": 5,
+  "price_cheap": 15,
+  "price_expensive": 49,
+  "price_too_expensive": 99
+}
