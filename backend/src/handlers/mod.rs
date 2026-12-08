@@ -300,7 +300,7 @@ pub async fn get_public_business_json(
         industry: profile.industry,
         location: profile.location,
         contact: PublicContactDto {
-            email: profile.contact_email,
+            email: None,
             phone: profile.phone,
         },
         business_hours: profile.business_hours,

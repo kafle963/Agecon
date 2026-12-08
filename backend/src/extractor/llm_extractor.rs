@@ -306,6 +306,7 @@ mod tests {
             resend_api_key: None,
             resend_from: None,
             frontend_url: "http://localhost:3000".into(),
+            admin_api_key: None,
         };
 
         let pages = vec![ParsedPage {

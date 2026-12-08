@@ -147,6 +147,14 @@ fn is_safe_ipv6(ip: Ipv6Addr) -> bool {
     if (segments[0] & 0xffc0) == 0xfe80 {
         return false;
     }
+    // 64:ff9b::/96 (NAT64)
+    if segments[0] == 0x0064 && segments[1] == 0xff9b {
+        return false;
+    }
+    // 2002::/16 (6to4 tunneling)
+    if segments[0] == 0x2002 {
+        return false;
+    }
 
     true
 }

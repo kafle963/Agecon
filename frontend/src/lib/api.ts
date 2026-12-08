@@ -26,8 +26,19 @@
 export const API_BASE_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
 
+function resolveEndpointUrl(path: string): { url: string; isConsole: boolean } {
+  const isPublic =
+    path.startsWith("/api/directory") || path.endsWith("/public.json");
+  if (isPublic) {
+    return { url: `${API_BASE_URL}${path}`, isConsole: false };
+  }
+  const suffix = path.replace(/^\/api/, "");
+  return { url: `/api/console${suffix}`, isConsole: true };
+}
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(`${API_BASE_URL}${path}`, {
+  const { url, isConsole } = resolveEndpointUrl(path);
+  const res = await fetch(url, {
     ...init,
     headers: {
       "Content-Type": "application/json",
@@ -37,6 +48,12 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   });
 
   if (!res.ok) {
+    if (res.status === 401 && isConsole && typeof window !== "undefined") {
+      const p = window.location.pathname;
+      if (p !== "/login" && p !== "/signup") {
+        window.location.href = "/login";
+      }
+    }
     let message = `Request failed (${res.status})`;
     try {
       const body = await res.json();

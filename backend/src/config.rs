@@ -26,6 +26,7 @@ pub struct AppConfig {
     pub resend_api_key: Option<String>,
     pub resend_from: Option<String>,
     pub frontend_url: String,
+    pub admin_api_key: Option<String>,
 }
 
 impl AppConfig {
@@ -120,6 +121,7 @@ impl AppConfig {
             resend_api_key: opt_env("RESEND_API_KEY"),
             resend_from: opt_env("RESEND_FROM"),
             frontend_url: opt_env("FRONTEND_URL").unwrap_or(cors_origin),
+            admin_api_key: opt_env("ADMIN_API_KEY"),
         }
     }
 

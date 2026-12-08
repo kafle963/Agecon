@@ -27,7 +27,27 @@ export function AuthSplitPage({ mode }: AuthSplitPageProps) {
     if (prefill) setEmail(prefill);
   }, [searchParams]);
 
-  const completeAuth = (userEmail: string, workspaceName: string) => {
+  const completeAuth = async (
+    userEmail: string,
+    workspaceName: string,
+    userPassword: string,
+  ) => {
+    try {
+      const res = await fetch("/api/auth/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: userEmail, password: userPassword }),
+      });
+      if (!res.ok) {
+        const errBody = await res.json().catch(() => ({}));
+        setError(errBody?.message || "Invalid credentials.");
+        return;
+      }
+    } catch {
+      setError("Unable to verify login right now.");
+      return;
+    }
+
     try {
       localStorage.setItem(
         "Agecon_user",
@@ -50,7 +70,7 @@ export function AuthSplitPage({ mode }: AuthSplitPageProps) {
     router.push("/overview");
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
     if (!email.trim() || !email.includes("@")) {
@@ -65,11 +85,20 @@ export function AuthSplitPage({ mode }: AuthSplitPageProps) {
       setError("Password must be at least 6 characters.");
       return;
     }
-    completeAuth(email.trim(), businessName.trim() || "Workspace");
+    await completeAuth(
+      email.trim(),
+      businessName.trim() || "Workspace",
+      password,
+    );
   };
 
-  const handleGoogleContinue = () => {
-    completeAuth(email.trim() || "founder@Agecon.dev", businessName.trim() || "Workspace");
+  const handleGoogleContinue = async () => {
+    setError(null);
+    await completeAuth(
+      email.trim() || "founder@Agecon.dev",
+      businessName.trim() || "Workspace",
+      password,
+    );
   };
 
   return (

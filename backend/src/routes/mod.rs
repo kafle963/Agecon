@@ -1,14 +1,18 @@
 ﻿use axum::{
     extract::DefaultBodyLimit,
+    middleware as axum_middleware,
     routing::{get, patch, post, put},
     Json, Router,
 };
 use serde::Serialize;
 
-use crate::handlers::{
-    agent_api, agent_interactions, agents_iam, connectivity, create_business, create_scan,
-    discovery, docs_html, get_business, get_dashboard, get_public_business_json, get_scan,
-    get_settings, interactions, list_businesses, openapi_json, update_business, AppState,
+use crate::{
+    handlers::{
+        agent_api, agent_interactions, agents_iam, connectivity, create_business, create_scan,
+        discovery, docs_html, get_business, get_dashboard, get_public_business_json, get_scan,
+        get_settings, interactions, list_businesses, openapi_json, update_business, AppState,
+    },
+    middleware::admin_auth::{require_admin_auth, security_headers},
 };
 
 #[derive(Serialize)]
@@ -26,23 +30,26 @@ async fn health() -> Json<HealthResponse> {
 
 /// Builds the Axum `Router` with all API, OpenAPI, and health routes.
 pub fn create_router(state: AppState) -> Router {
-    Router::new()
+    // Tier 1: Public health & read-only discovery endpoints
+    let public_routes = Router::new()
         .route("/health", get(health))
-        .route("/docs", get(docs_html))
-        .route("/api/openapi.json", get(openapi_json))
-        .route("/api/dashboard", get(get_dashboard))
-        .route("/api/settings", get(get_settings))
-        .route("/api/scans", post(create_scan))
-        .route("/api/scans/:scan_id", get(get_scan))
-        .route("/api/businesses", get(list_businesses))
-        .route("/api/businesses", post(create_business))
-        .route("/api/businesses/:business_id", get(get_business))
-        .route("/api/businesses/:business_id", patch(update_business))
+        .route("/llms.txt", get(discovery::get_llms_txt))
+        .route("/api/directory", get(discovery::list_public_directory))
+        .route(
+            "/api/directory/:slug_or_id",
+            get(discovery::get_public_directory_business),
+        )
+        .route(
+            "/api/directory/:slug_or_id/schema.json",
+            get(discovery::get_schema_org_json_ld),
+        )
         .route(
             "/api/businesses/:business_id/public.json",
             get(get_public_business_json),
-        )
-        // Version 2: Standardized Agent-Facing REST API (read-only) + Version 5: Website-First Query
+        );
+
+    // Tier 2: External Agent API (X-Agent-Key / Bearer + per-agent rate limiter)
+    let agent_routes = Router::new()
         .route("/api/agent/query", post(agent_api::agent_query))
         .route("/api/agent/businesses", get(agent_api::agent_list_businesses))
         .route(
@@ -65,18 +72,39 @@ pub fn create_router(state: AppState) -> Router {
             "/api/agent/businesses/:business_id/faqs",
             get(agent_api::agent_get_faqs),
         )
-        // Version 2: Public Discovery & Machine-Readable Resources
-        .route("/llms.txt", get(discovery::get_llms_txt))
-        .route("/api/directory", get(discovery::list_public_directory))
         .route(
-            "/api/directory/:slug_or_id",
-            get(discovery::get_public_directory_business),
+            "/api/agent/businesses/:business_id/capabilities",
+            get(agent_interactions::agent_list_capabilities),
         )
         .route(
-            "/api/directory/:slug_or_id/schema.json",
-            get(discovery::get_schema_org_json_ld),
+            "/api/agent/requests",
+            post(agent_interactions::agent_submit_request),
         )
-        // Version 2: Agent Connectivity Dashboard & Activity
+        .route(
+            "/api/agent/requests",
+            get(agent_interactions::agent_list_requests),
+        )
+        .route(
+            "/api/agent/requests/:request_id",
+            get(agent_interactions::agent_get_request),
+        )
+        .route(
+            "/api/agent/requests/:request_id/responses",
+            get(agent_interactions::agent_get_request_responses),
+        );
+
+    // Tier 3: Owner / Admin Control Plane (protected by ADMIN_API_KEY)
+    let admin_routes = Router::new()
+        .route("/docs", get(docs_html))
+        .route("/api/openapi.json", get(openapi_json))
+        .route("/api/dashboard", get(get_dashboard))
+        .route("/api/settings", get(get_settings))
+        .route("/api/scans", post(create_scan))
+        .route("/api/scans/:scan_id", get(get_scan))
+        .route("/api/businesses", get(list_businesses))
+        .route("/api/businesses", post(create_business))
+        .route("/api/businesses/:business_id", get(get_business))
+        .route("/api/businesses/:business_id", patch(update_business))
         .route(
             "/api/connectivity/overview",
             get(connectivity::get_connectivity_overview),
@@ -85,7 +113,6 @@ pub fn create_router(state: AppState) -> Router {
             "/api/connectivity/activity",
             get(connectivity::get_connectivity_activity),
         )
-        // Version 3: Agent Identity, Credentials & Business Permissions
         .route("/api/agents", post(agents_iam::register_agent))
         .route("/api/agents", get(agents_iam::list_agents))
         .route("/api/agents/:agent_id", get(agents_iam::get_agent))
@@ -109,7 +136,6 @@ pub fn create_router(state: AppState) -> Router {
             "/api/businesses/:business_id/permissions/:agent_id",
             put(agents_iam::update_business_permission),
         )
-        // Version 4: Business Capabilities & Owner Interaction Management
         .route(
             "/api/capabilities/templates",
             get(interactions::list_capability_templates),
@@ -158,27 +184,16 @@ pub fn create_router(state: AppState) -> Router {
             "/api/interactions/analytics",
             get(interactions::get_analytics),
         )
-        // Version 4: External Agent Interaction REST API
-        .route(
-            "/api/agent/businesses/:business_id/capabilities",
-            get(agent_interactions::agent_list_capabilities),
-        )
-        .route(
-            "/api/agent/requests",
-            post(agent_interactions::agent_submit_request),
-        )
-        .route(
-            "/api/agent/requests",
-            get(agent_interactions::agent_list_requests),
-        )
-        .route(
-            "/api/agent/requests/:request_id",
-            get(agent_interactions::agent_get_request),
-        )
-        .route(
-            "/api/agent/requests/:request_id/responses",
-            get(agent_interactions::agent_get_request_responses),
-        )
+        .layer(axum_middleware::from_fn_with_state(
+            state.clone(),
+            require_admin_auth,
+        ));
+
+    Router::new()
+        .merge(public_routes)
+        .merge(agent_routes)
+        .merge(admin_routes)
+        .layer(axum_middleware::from_fn(security_headers))
         .layer(DefaultBodyLimit::max(1024 * 1024))
         .with_state(state)
 }
